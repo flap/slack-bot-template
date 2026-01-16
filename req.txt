@@ -1,0 +1,12 @@
+# Spec:
+
+## ChatBot on slack to integrate with bedrock agentcore
+## agentcore: sample agentcore to pass user prompt to amazon nova 2 lite
+## Permissions: configure permissions with a parametrized list
+## Metrics: bring request/response statics including number of tokens
+## Documentation and setup: build documentation and create automatization of setup slack 
+
+
+
+
+
